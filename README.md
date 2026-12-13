@@ -1,22 +1,41 @@
-# DEYOffice pour Windows
+[![DEYOffice 1.3 pour Windows, l’accueil avec les applications, modèles et fichiers récents](Apercu.png)](Accueil.png)
 
-**Version 1.3 · Gratuit · Sans inscription · LibreOffice requis**
+<p align="center">
+  <strong><a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Setup.exe">Installer DEYOffice pour Windows</a></strong> ·
+  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice.exe">Version portable</a> ·
+  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-1.3-Windows.zip">Archive ZIP avec les modèles</a>
+</p>
 
-Retrouvez vos documents récents, ouvrez un modèle de budget ou de présentation et convertissez plusieurs fichiers à la fois. DEYOffice réunit les outils de LibreOffice dans un accueil en français. Vous pouvez aussi installer chaque application séparément.
+**DEYOffice est gratuit et sans inscription.** Il réunit vos outils [LibreOffice](https://fr.libreoffice.org/download/) dans un accueil en français. Épinglez votre budget, partez d’un modèle de présentation ou convertissez un dossier de travail en PDF.
 
-**[Télécharger l’installateur Windows](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Setup.exe)** &nbsp; · &nbsp; [Version portable](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice.exe) &nbsp; · &nbsp; [Archive ZIP avec guide et modèles](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-1.3-Windows.zip)
+## Découvrez l’interface
 
-![Accueil DEYOffice avec les six éditeurs, les modèles et les documents récents](Accueil.png)
+| Votre espace de travail | Les modèles prêts à remplir |
+| :--- | :--- |
+| [![Accueil de DEYOffice avec un budget épinglé et trois documents récents](Accueil.png)](Accueil.png) | [![Modèles de compte rendu, de budget et de présentation](Modeles.png)](Modeles.png) |
+| Retrouvez vos fichiers récents et ouvrez l’un des six éditeurs. | Créez une copie du modèle choisi et conservez l’original. |
 
-## Premiers pas
+*Cliquez sur une capture pour l’agrandir. Les documents présentés sont des exemples.*
+
+## Convertir plusieurs fichiers en PDF
+
+Déposez un compte rendu, un budget et une présentation dans le convertisseur. Choisissez **PDF** et lancez la conversion des trois documents en une seule fois.
+
+[![Trois documents Writer, Calc et Impress prêts à être convertis en PDF](Convertisseur.png)](Convertisseur.png)
+
+Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un nom de sortie existe déjà, DEYOffice ajoute un numéro. Vérifiez la mise en page des documents complexes après conversion.
+
+## Choisir ses applications
 
 1. Installez [LibreOffice pour Windows](https://fr.libreoffice.org/download/) si vous ne l’avez pas déjà.
-2. Ouvrez **DEYOffice-Setup.exe**. Cochez **Accueil complet** pour retrouver tous les outils dans une seule fenêtre. Ajoutez les applications souhaitées pour disposer de leurs raccourcis individuels.
+2. Ouvrez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Setup.exe). Cochez **Accueil complet** pour retrouver tous les outils dans une seule fenêtre. Ajoutez les applications souhaitées pour disposer de leurs raccourcis individuels.
 3. Lancez votre application depuis le menu Démarrer. Le bouton **Continuer sans donner** donne accès à toutes les fonctions.
+
+<p align="center"><a href="Installation.png"><img src="Installation.png" alt="Installateur de DEYOffice avec Writer, Calc et Impress sélectionnés parmi les huit choix" width="545"></a></p>
 
 La version portable fonctionne sans installation de DEYOffice. Elle utilise aussi LibreOffice. Les préférences sont conservées sur votre compte Windows.
 
-## Installer une application
+### Téléchargements individuels
 
 | Téléchargement Windows | Utilisation |
 | --- | --- |
@@ -27,12 +46,6 @@ La version portable fonctionne sans installation de DEYOffice. Elle utilise auss
 | [Base](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Base-Setup.exe) | Gérer des bases de données |
 | [Math](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Math-Setup.exe) | Composer des formules mathématiques |
 | [Convertisseur](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Convertisseur-Setup.exe) | Convertir des lots de fichiers et exporter en PDF |
-
-## Convertir des fichiers
-
-Déposez des documents dans le convertisseur, choisissez un format commun et sélectionnez un dossier de sortie. Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un nom de sortie existe déjà, DEYOffice ajoute un numéro. Vérifiez la mise en page des documents complexes après conversion.
-
-![Convertisseur de fichiers DEYOffice](Convertisseur.png)
 
 ## Utilisation et confidentialité
 
