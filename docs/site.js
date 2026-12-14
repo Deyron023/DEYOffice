@@ -38,6 +38,7 @@
   const links = [...document.querySelectorAll("[data-view]")];
   const shots = links.map(a => ({ url: a.href, alt: a.dataset.alt, label: a.textContent.trim() }));
   shots.push({url: $("setup").href, alt: $("setup").querySelector("img").alt, label: "Installation"});
+  if ($("prerequisite")) shots.push({url: $("prerequisite").href, alt: "Écran de téléchargement de LibreOffice avec les boutons Localiser et Vérifier à nouveau.", label: "LibreOffice"});
   const dialog = $("viewer");
   const full = $("full");
   let active = 0;
@@ -85,11 +86,11 @@
     $("caption").textContent = shots[slide].label;
   }
   if (typeof dialog.showModal === "function") {
-    for (const link of [$("zoom"), $("expand"), $("setup")]) {
+    for (const link of [$("zoom"), $("expand"), $("setup"), $("prerequisite")].filter(Boolean)) {
       link.addEventListener("click", event => {
         if (!regular(event)) return;
         event.preventDefault();
-        show(link === $("setup") ? shots.length - 1 : active);
+        show(shots.findIndex(shot => shot.url === link.href));
         dialog.showModal();
       });
     }
