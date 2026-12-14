@@ -12,17 +12,37 @@ la suite sur votre compte Windows. Pour la retrouver, maintenez Maj pendant
 le lancement ou ouvrez Paramètres, Solidarité, puis Voir les organismes
 depuis l’accueil. Décochez la case pour rétablir l’affichage au démarrage.
 
+LibreOffice requis • Installateurs DEYOffice 1.3.1
+Ouvrez DEYOffice-Setup.exe ou un installateur individuel. Si vous avez
+téléchargé l’archive ZIP, décompressez-la d’abord. Les huit installateurs
+vérifient la présence de LibreOffice. Si le logiciel est détecté, le choix
+des applications est disponible sans autre téléchargement.
+
+Si LibreOffice manque sur votre PC Windows x64 ou ARM64
+1. Cliquez sur « Télécharger LibreOffice ». DEYOffice télécharge le fichier
+   MSI officiel adapté à votre PC et vérifie son empreinte SHA-256.
+2. Cliquez sur « Installer LibreOffice » et suivez l’assistant Windows.
+   Windows peut demander l’autorisation d’un administrateur.
+3. Une fois LibreOffice détecté, poursuivez l’installation de DEYOffice.
+
+Si le téléchargement échoue, cliquez sur « Site officiel » ou rendez-vous
+sur https://fr.libreoffice.org/download/ pour installer LibreOffice.
+Revenez ensuite dans DEYOffice et cliquez sur « Vérifier à nouveau ».
+Si LibreOffice est installé ailleurs, cliquez sur « Localiser » et
+sélectionnez le fichier soffice.exe dans le dossier program de LibreOffice.
+
 Installation au choix
-Décompressez l’archive et lancez DEYOffice-Setup.exe. Cochez uniquement
-les applications à installer. Pour une première installation, Writer, Calc
-et Impress sont présélectionnés. Si des applications 1.2 sont détectées,
-seules celles à mettre à jour sont présélectionnées.
+Dans l’installateur général, cochez les applications à installer. Pour une
+première installation, Writer, Calc et Impress sont présélectionnés.
+Si des applications 1.2 sont détectées, seules celles à mettre à jour
+sont présélectionnées.
 Ajoutez si besoin Draw, Base, Math ou le convertisseur. L’option Accueil
 complet installe le lanceur commun, qui donne accès à tous les outils.
 Cochez l’option Bureau si vous souhaitez des raccourcis supplémentaires.
 Cliquez sur Installer. L’installation concerne votre compte Windows.
 
-Vous pouvez également télécharger un installateur individuel depuis GitHub. Il contient uniquement le paquet sélectionné.
+Pour installer une seule application, vous pouvez télécharger son propre
+installateur dans la rubrique « Les applications » du site DEYOffice.
 Lancez les applications depuis le dossier DEYOffice du menu Démarrer.
 Pour en retirer une seule, ouvrez Paramètres Windows, Applications,
 Applications installées, puis recherchez DEYOffice et le nom du module.
@@ -33,10 +53,10 @@ Chaque application utilise un dossier de réglages distinct dans
 %LOCALAPPDATA%\DEYOffice\Applications. L’installation ne change pas
 les applications par défaut de Windows.
 
-Pour utiliser la suite sans l’installer, ouvrez simplement DEYOffice.exe.
-LibreOffice pour Windows est nécessaire dans les deux cas. En cas d’échec
-de la détection, indiquez le fichier LibreOffice\program\soffice.exe dans
-la boîte de dialogue du module ou via Paramètres puis Localiser dans l’accueil.
+La version portable DEYOffice.exe nécessite aussi LibreOffice pour Windows.
+Installez d’abord LibreOffice si nécessaire. Pour indiquer son emplacement,
+choisissez le fichier LibreOffice\program\soffice.exe dans la boîte de
+dialogue du module ou via Paramètres puis Localiser dans l’accueil.
 
 L’accueil et les éditeurs
 Créez un document vierge ou choisissez un modèle. Chaque modèle s’ouvre
@@ -77,9 +97,7 @@ pendant la conversion. Ce traitement utilise le logiciel local LibreOffice.
 
 Personnalisation et retour aux réglages d’origine
 Les réglages, les ressources et l’historique de l’accueil sont conservés dans
-%LOCALAPPDATA%\DEYOffice. L’historique peut contenir des chemins et des dates.
-Le convertisseur crée des copies temporaires locales et tente de les
-supprimer à la fin du traitement. Une interruption peut en laisser sur le disque.
+%LOCALAPPDATA%\DEYOffice. Les documents ne sont pas stockés dans l’application.
 Fermez les éditeurs, puis désactivez Profil DEYOffice dans les paramètres
 pour ouvrir les prochains documents avec votre profil LibreOffice habituel.
 Les extensions de votre profil habituel ne sont pas importées.
@@ -90,4 +108,3 @@ habituelle. Le profil indépendant ne lance pas l’installation automatique MAR
 DEYOffice est un projet indépendant. LibreOffice est édité par
 The Document Foundation. Aucun compte, abonnement ou don n’est nécessaire.
 Les polices Jersey 10 et Nunito Sans sont accompagnées de leurs licences OFL.
-

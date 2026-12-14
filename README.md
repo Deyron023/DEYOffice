@@ -1,9 +1,9 @@
 [![DEYOffice 1.3 pour Windows, l’accueil avec les applications, modèles et fichiers récents](Apercu.png)](Accueil.png)
 
 <p align="center">
-  <strong><a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Setup.exe">Installer DEYOffice pour Windows</a></strong> ·
-  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice.exe">Version portable</a> ·
-  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-1.3-Windows.zip">Archive ZIP avec les modèles</a>
+  <strong><a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe">Installer DEYOffice pour Windows</a></strong> ·
+  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe">Version portable</a> ·
+  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-1.3.1-Windows.zip">Archive ZIP avec les modèles</a>
 </p>
 
 **DEYOffice est gratuit et sans inscription.** Il réunit vos outils [LibreOffice](https://fr.libreoffice.org/download/) dans un accueil en français. Épinglez votre budget, partez d’un modèle de présentation ou convertissez un dossier de travail en PDF.
@@ -25,27 +25,31 @@ Déposez un compte rendu, un budget et une présentation dans le convertisseur. 
 
 Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un nom de sortie existe déjà, DEYOffice ajoute un numéro. Vérifiez la mise en page des documents complexes après conversion.
 
-## Choisir ses applications
+## Installer DEYOffice
 
-1. Installez [LibreOffice pour Windows](https://fr.libreoffice.org/download/) si vous ne l’avez pas déjà.
-2. Ouvrez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Setup.exe). Cochez **Accueil complet** pour retrouver tous les outils dans une seule fenêtre. Ajoutez les applications souhaitées pour disposer de leurs raccourcis individuels.
-3. Lancez votre application depuis le menu Démarrer. Le bouton **Continuer sans donner** donne accès à toutes les fonctions.
+1. Lancez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe) ou l’un des sept installateurs individuels. Si LibreOffice est détecté, passez à l’étape 3.
+2. Cliquez sur **Télécharger LibreOffice**. Sur Windows x64 ou ARM64, l’installateur récupère le fichier officiel et vérifie son empreinte SHA-256. Cliquez ensuite sur **Installer LibreOffice** et suivez l’assistant Windows.
+3. Une fois LibreOffice détecté, sélectionnez vos applications. L’option **Accueil complet** de l’installateur général réunit tous les outils dans une fenêtre. Cliquez sur **Installer** puis ouvrez votre application depuis le menu Démarrer.
 
-<p align="center"><a href="Installation.png"><img src="Installation.png" alt="Installateur de DEYOffice avec Writer, Calc et Impress sélectionnés parmi les huit choix" width="545"></a></p>
+Si LibreOffice est déjà installé ailleurs, utilisez **Localiser** pour sélectionner `soffice.exe` dans son dossier `program`. Vous pouvez aussi [télécharger LibreOffice pour Windows](https://fr.libreoffice.org/download/) sur le site officiel, l’installer et cliquer sur **Vérifier à nouveau** dans DEYOffice.
 
-La version portable fonctionne sans installation de DEYOffice. Elle utilise aussi LibreOffice. Les préférences sont conservées sur votre compte Windows.
+| Si LibreOffice est absent | Choix des applications |
+| :--- | :--- |
+| [![Télécharger ou localiser LibreOffice](docs/Prerequis.png)](docs/Prerequis.png) | [![Choix de Writer, Calc et Impress dans l’installateur général](docs/Installation.png)](docs/Installation.png) |
+
+La version portable de DEYOffice nécessite un PC équipé de LibreOffice. Les préférences sont conservées sur votre compte Windows.
 
 ### Téléchargements individuels
 
 | Téléchargement Windows | Utilisation |
 | --- | --- |
-| [Writer](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Writer-Setup.exe) | Rédiger des lettres et des comptes rendus en ODT ou DOCX |
-| [Calc](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Calc-Setup.exe) | Suivre un budget et travailler sur des tableaux ODS, XLSX et CSV |
-| [Impress](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Impress-Setup.exe) | Préparer des présentations ODP et PPTX |
-| [Draw](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Draw-Setup.exe) | Créer des schémas et des dessins |
-| [Base](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Base-Setup.exe) | Gérer des bases de données |
-| [Math](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Math-Setup.exe) | Composer des formules mathématiques |
-| [Convertisseur](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/DEYOffice-Convertisseur-Setup.exe) | Convertir des lots de fichiers et exporter en PDF |
+| [Writer](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Writer-Setup.exe) | Rédiger des lettres et des comptes rendus en ODT ou DOCX |
+| [Calc](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Calc-Setup.exe) | Suivre un budget et travailler sur des tableaux ODS, XLSX et CSV |
+| [Impress](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Impress-Setup.exe) | Préparer des présentations ODP et PPTX |
+| [Draw](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Draw-Setup.exe) | Créer des schémas et des dessins |
+| [Base](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Base-Setup.exe) | Gérer des bases de données |
+| [Math](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Math-Setup.exe) | Composer des formules mathématiques |
+| [Convertisseur](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Convertisseur-Setup.exe) | Convertir des lots de fichiers et exporter en PDF |
 
 ## Utilisation et confidentialité
 
@@ -55,6 +59,6 @@ Les dons sont facultatifs. Au démarrage, vous pouvez ouvrir la page officielle 
 
 ## Vérifier le téléchargement
 
-Les programmes de cette version ne sont pas signés numériquement. Windows peut afficher un avertissement. Consultez les [empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.0/SHA256SUMS.txt) et la [fiche de la version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.0).
+Les exécutables de DEYOffice ne sont pas signés numériquement. Windows peut afficher un avertissement. Consultez les [empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt) et la [fiche de la version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1).
 
 DEYOffice est un projet indépendant. LibreOffice est édité par The Document Foundation. Ce dépôt diffuse les programmes et leur documentation. Le code source de DEYOffice n’est pas publié.
