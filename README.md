@@ -1,12 +1,34 @@
-[![DEYOffice 1.3 pour Windows, l’accueil avec les applications, modèles et fichiers récents](Apercu.png)](Accueil.png)
+[![DEYOffice 1.3 pour Windows, l’accueil avec les applications, les modèles et les fichiers récents](Apercu.png)](https://deyron023.github.io/DEYOffice/)
 
-<p align="center">
-  <strong><a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe">Installer DEYOffice pour Windows</a></strong> ·
-  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe">Version portable</a> ·
-  <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-1.3.1-Windows.zip">Archive ZIP avec les modèles</a>
-</p>
+# DEYOffice
 
-**DEYOffice est gratuit et sans inscription.** Il réunit vos outils [LibreOffice](https://fr.libreoffice.org/download/) dans un accueil en français. Épinglez votre budget, partez d’un modèle de présentation ou convertissez un dossier de travail en PDF.
+**Créez un budget à partir d’un modèle et convertissez plusieurs documents en PDF en une seule fois.** DEYOffice réunit les six éditeurs de [LibreOffice](https://fr.libreoffice.org/download/) et un convertisseur dans un accueil en français. Épinglez votre budget pour le retrouver dès l’ouverture.
+
+**[Télécharger DEYOffice pour Windows](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe)** · [Notes de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1) · [Empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt)
+
+Windows · Gratuit · Sans inscription · LibreOffice requis
+
+L’installateur 1.3.1 vous guide pour ajouter LibreOffice si nécessaire. Les applications et la version portable restent en version 1.3. Les exécutables de DEYOffice sont **non signés**. Windows peut afficher un avertissement.
+
+## Installer DEYOffice en trois étapes
+
+1. **Ouvrez l’installateur.** Lancez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe) ou l’un des sept installateurs individuels. Si LibreOffice est détecté, passez à l’étape 3.
+2. **Ajoutez LibreOffice si nécessaire.** Sur Windows x64 ou ARM64, cliquez sur **Télécharger LibreOffice**. L’installateur récupère le fichier officiel et vérifie son empreinte SHA-256. Cliquez ensuite sur **Installer LibreOffice** et suivez l’assistant Windows.
+3. **Choisissez vos applications.** Une fois LibreOffice détecté, sélectionnez vos outils. Dans l’installateur général, l’option **Accueil complet** les réunit dans une seule fenêtre. Cliquez sur **Installer**, puis ouvrez votre application depuis le menu Démarrer.
+
+Si LibreOffice est déjà installé ailleurs, utilisez **Localiser** pour sélectionner `soffice.exe` dans son dossier `program`. Vous pouvez aussi [télécharger LibreOffice pour Windows](https://fr.libreoffice.org/download/) sur le site officiel, l’installer et cliquer sur **Vérifier à nouveau** dans DEYOffice.
+
+| Si LibreOffice est absent | Choix des applications |
+| :--- | :--- |
+| [![Télécharger ou localiser LibreOffice](docs/Prerequis.png)](docs/Prerequis.png) | [![Choix de Writer, Calc et Impress dans l’installateur général](docs/Installation.png)](docs/Installation.png) |
+
+## Convertir trois documents en PDF
+
+Déposez un compte rendu, un budget et une présentation dans le convertisseur. Choisissez **PDF**, sélectionnez le dossier de sortie et cliquez sur **Convertir**.
+
+[![Trois documents Writer, Calc et Impress prêts à être convertis en PDF](Convertisseur.png)](Convertisseur.png)
+
+Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un nom de sortie existe déjà, DEYOffice ajoute un numéro. Vérifiez la mise en page des documents complexes après conversion.
 
 ## Découvrez l’interface
 
@@ -17,29 +39,14 @@
 
 *Cliquez sur une capture pour l’agrandir. Les documents présentés sont des exemples.*
 
-## Convertir plusieurs fichiers en PDF
+## Autres téléchargements
 
-Déposez un compte rendu, un budget et une présentation dans le convertisseur. Choisissez **PDF** et lancez la conversion des trois documents en une seule fois.
-
-[![Trois documents Writer, Calc et Impress prêts à être convertis en PDF](Convertisseur.png)](Convertisseur.png)
-
-Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un nom de sortie existe déjà, DEYOffice ajoute un numéro. Vérifiez la mise en page des documents complexes après conversion.
-
-## Installer DEYOffice
-
-1. Lancez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe) ou l’un des sept installateurs individuels. Si LibreOffice est détecté, passez à l’étape 3.
-2. Cliquez sur **Télécharger LibreOffice**. Sur Windows x64 ou ARM64, l’installateur récupère le fichier officiel et vérifie son empreinte SHA-256. Cliquez ensuite sur **Installer LibreOffice** et suivez l’assistant Windows.
-3. Une fois LibreOffice détecté, sélectionnez vos applications. L’option **Accueil complet** de l’installateur général réunit tous les outils dans une fenêtre. Cliquez sur **Installer** puis ouvrez votre application depuis le menu Démarrer.
-
-Si LibreOffice est déjà installé ailleurs, utilisez **Localiser** pour sélectionner `soffice.exe` dans son dossier `program`. Vous pouvez aussi [télécharger LibreOffice pour Windows](https://fr.libreoffice.org/download/) sur le site officiel, l’installer et cliquer sur **Vérifier à nouveau** dans DEYOffice.
-
-| Si LibreOffice est absent | Choix des applications |
-| :--- | :--- |
-| [![Télécharger ou localiser LibreOffice](docs/Prerequis.png)](docs/Prerequis.png) | [![Choix de Writer, Calc et Impress dans l’installateur général](docs/Installation.png)](docs/Installation.png) |
-
-La version portable de DEYOffice nécessite un PC équipé de LibreOffice. Les préférences sont conservées sur votre compte Windows.
+- [Version portable](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe) pour ouvrir DEYOffice sans l’installer si LibreOffice est déjà présent sur le PC. Vos préférences restent sur votre compte Windows.
+- [Archive ZIP](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-1.3.1-Windows.zip) pour récupérer les modèles et le guide avec les programmes. Extrayez l’archive avant de lancer l’installateur.
 
 ### Téléchargements individuels
+
+Pour installer une seule application, choisissez son lien dans le tableau. Chaque installateur vérifie la présence de LibreOffice.
 
 | Téléchargement Windows | Utilisation |
 | --- | --- |
@@ -59,6 +66,6 @@ Les dons sont facultatifs. Au démarrage, vous pouvez ouvrir la page officielle 
 
 ## Vérifier le téléchargement
 
-Les exécutables de DEYOffice ne sont pas signés numériquement. Windows peut afficher un avertissement. Consultez les [empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt) et la [fiche de la version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1).
+Avant d’ouvrir un fichier, comparez son empreinte aux [empreintes SHA-256 de DEYOffice 1.3.1](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt). La [fiche de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1) précise ce qui change dans les installateurs.
 
 DEYOffice est un projet indépendant. LibreOffice est édité par The Document Foundation. Ce dépôt diffuse les programmes et leur documentation. Le code source de DEYOffice n’est pas publié.
