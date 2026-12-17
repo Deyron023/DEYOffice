@@ -11,7 +11,7 @@
   function choosePlatform() {
     const preference = new URLSearchParams(location.search).get("os");
     const hash = location.hash;
-    const os = ["#linux","#themes"].includes(hash) ? "linux" :
+    const os = hash === "#linux" ? "linux" :
       ["#applications","#installation"].includes(hash) ? "windows" :
       ["windows","linux"].includes(preference) ? preference :
       (hash && document.documentElement.dataset.os) || (desktopLinux ? "linux" : "windows");
@@ -108,7 +108,7 @@
   });
   function zoom(enabled) {
     const frame = full.parentElement;
-    const size = Math.max(full.naturalWidth, 2 * full.getBoundingClientRect().width);
+    const size = Math.max(full.naturalWidth, 2 * full.getBoundingClientRect().width, 1.3 * frame.clientWidth);
     frame.style.setProperty("--zoom-width", size + "px");
     frame.classList.toggle("big", enabled);
     $("size").setAttribute("aria-pressed", String(enabled));
