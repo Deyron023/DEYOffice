@@ -1,18 +1,36 @@
-[![DEYOffice 1.3 pour Windows, l’accueil avec les applications, les modèles et les fichiers récents](Apercu.png)](https://deyron023.github.io/DEYOffice/)
+[![DEYOffice pour Windows, l’accueil avec les applications, les modèles et les fichiers récents](Apercu.png)](https://deyron023.github.io/DEYOffice/)
 
 # DEYOffice
 
 **Créez un budget à partir d’un modèle et convertissez plusieurs documents en PDF en une seule fois.** DEYOffice réunit les six éditeurs de [LibreOffice](https://fr.libreoffice.org/download/) et un convertisseur dans un accueil en français. Épinglez votre budget pour le retrouver dès l’ouverture.
 
-**[Télécharger DEYOffice pour Windows](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe)** · [Notes de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1) · [Empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt)
+**[Télécharger DEYOffice pour Windows](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Setup.exe)** · **[Télécharger pour Linux](https://deyron023.github.io/DEYOffice/?os=linux)** · [Notes de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.5.0) · [Empreintes SHA-256](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/SHA256SUMS.txt)
 
-Windows · Gratuit · Sans inscription · LibreOffice requis
+Windows et Linux · Gratuit · Sans inscription · LibreOffice requis
 
-L’installateur 1.3.1 vous guide pour ajouter LibreOffice si nécessaire. Les applications et la version portable restent en version 1.3. Les exécutables de DEYOffice sont **non signés**. Windows peut afficher un avertissement.
+## Les nouveautés de DEYOffice 1.5.0
 
-## Installer DEYOffice en trois étapes
+**Installer les thèmes dans votre LibreOffice habituel.** Sous Windows, ouvrez **Paramètres → Ajouter les thèmes**. Sous Linux, ouvrez **Réglages → Ajouter les deux thèmes à mon LibreOffice habituel**. Confirmez dans le gestionnaire d’extensions de LibreOffice. Dans **Outils → Options → LibreOffice → Apparence**, choisissez **DEYOffice Menthe** ou **DEYOffice Lilas**. Les couleurs du bureau peuvent varier. Les thèmes complets demandent LibreOffice 25.2 ou ultérieur.
 
-1. **Ouvrez l’installateur.** Lancez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe) ou l’un des sept installateurs individuels. Si LibreOffice est détecté, passez à l’étape 3.
+**Mettre à jour DEYOffice.** Avec une ancienne version, téléchargez la 1.5.0 une première fois et fermez vos applications avant de l’installer. À partir de la 1.5.0, utilisez **Rechercher une mise à jour** dans ces mêmes réglages. La vérification se fait à votre demande. Pour un module Windows installé seul, cherchez par exemple **Paramètres DEYOffice Writer** dans le menu Démarrer.
+
+| Paramètres Windows | Réglages Linux |
+| :--- | :--- |
+| [![Installer les thèmes et vérifier les mises à jour sous Windows](docs/Parametres-Windows.png)](docs/Parametres-Windows.png) | [![Réglages du lanceur sous Debian](docs/Reglages-Linux.png)](docs/Reglages-Linux.png) |
+
+## Installer DEYOffice sous Linux
+
+- **[Version portable ZIP](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-1.5.0-Linux.zip)** — extrayez le ZIP et lancez `java -jar DEYOffice.jar` depuis le dossier extrait. Il faut Java graphique 11 ou plus récent et les modules LibreOffice que vous souhaitez utiliser. Pour actualiser vos raccourcis 1.4, choisissez à nouveau **Réglages → Installer des raccourcis** depuis cette nouvelle copie.
+- **[Paquet Debian, Ubuntu et Mint](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-1.5.0-Linux.deb)** — ouvrez le DEB dans la logithèque. Une confirmation du système peut être nécessaire.
+- [Guide Linux](docs/Guide-Linux.txt) · [Extensions de couleur sans lanceur](https://deyron023.github.io/DEYOffice/?os=linux#themes)
+
+[![Accueil de DEYOffice sous Linux](docs/Linux.png)](docs/Linux.png)
+
+## Installer DEYOffice sous Windows
+
+L’installateur vous guide pour ajouter LibreOffice si nécessaire. Les exécutables DEYOffice ne sont pas signés individuellement. Windows peut afficher un avertissement.
+
+1. **Ouvrez l’installateur.** Lancez [DEYOffice-Setup.exe](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Setup.exe) ou l’un des sept installateurs individuels. Si LibreOffice est détecté, passez à l’étape 3.
 2. **Ajoutez LibreOffice si nécessaire.** Sur Windows x64 ou ARM64, cliquez sur **Télécharger LibreOffice**. L’installateur récupère le fichier officiel et vérifie son empreinte SHA-256. Cliquez ensuite sur **Installer LibreOffice** et suivez l’assistant Windows.
 3. **Choisissez vos applications.** Une fois LibreOffice détecté, sélectionnez vos outils. Dans l’installateur général, l’option **Accueil complet** les réunit dans une seule fenêtre. Cliquez sur **Installer**, puis ouvrez votre application depuis le menu Démarrer.
 
@@ -41,8 +59,8 @@ Le traitement se fait sur l’ordinateur. Les originaux sont conservés. Si un n
 
 ## Autres téléchargements
 
-- [Version portable](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe) pour ouvrir DEYOffice sans l’installer si LibreOffice est déjà présent sur le PC. Vos préférences restent sur votre compte Windows.
-- [Archive ZIP](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-1.3.1-Windows.zip) pour récupérer les modèles et le guide avec les programmes. Extrayez l’archive avant de lancer l’installateur.
+- [Version portable](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice.exe) pour ouvrir DEYOffice sans l’installer si LibreOffice est déjà présent sur le PC. Vos préférences restent sur votre compte Windows.
+- [Archive ZIP](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-1.5.0-Windows.zip) pour récupérer les modèles et le guide avec les programmes. Extrayez l’archive avant de lancer l’installateur.
 
 ### Téléchargements individuels
 
@@ -50,13 +68,13 @@ Pour installer une seule application, choisissez son lien dans le tableau. Chaqu
 
 | Téléchargement Windows | Utilisation |
 | --- | --- |
-| [Writer](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Writer-Setup.exe) | Rédiger des lettres et des comptes rendus en ODT ou DOCX |
-| [Calc](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Calc-Setup.exe) | Suivre un budget et travailler sur des tableaux ODS, XLSX et CSV |
-| [Impress](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Impress-Setup.exe) | Préparer des présentations ODP et PPTX |
-| [Draw](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Draw-Setup.exe) | Créer des schémas et des dessins |
-| [Base](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Base-Setup.exe) | Gérer des bases de données |
-| [Math](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Math-Setup.exe) | Composer des formules mathématiques |
-| [Convertisseur](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Convertisseur-Setup.exe) | Convertir des lots de fichiers et exporter en PDF |
+| [Writer](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Writer-Setup.exe) | Rédiger des lettres et des comptes rendus en ODT ou DOCX |
+| [Calc](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Calc-Setup.exe) | Suivre un budget et travailler sur des tableaux ODS, XLSX et CSV |
+| [Impress](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Impress-Setup.exe) | Préparer des présentations ODP et PPTX |
+| [Draw](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Draw-Setup.exe) | Créer des schémas et des dessins |
+| [Base](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Base-Setup.exe) | Gérer des bases de données |
+| [Math](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Math-Setup.exe) | Composer des formules mathématiques |
+| [Convertisseur](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/DEYOffice-Convertisseur-Setup.exe) | Convertir des lots de fichiers et exporter en PDF |
 
 ## Utilisation et confidentialité
 
@@ -66,6 +84,6 @@ Les dons sont facultatifs. Au démarrage, vous pouvez ouvrir la page officielle 
 
 ## Vérifier le téléchargement
 
-Avant d’ouvrir un fichier, comparez son empreinte aux [empreintes SHA-256 de DEYOffice 1.3.1](https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt). La [fiche de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1) précise ce qui change dans les installateurs.
+Avant d’ouvrir un fichier, comparez son empreinte aux [empreintes SHA-256 de DEYOffice 1.5.0](https://github.com/Deyron023/DEYOffice/releases/download/v1.5.0/SHA256SUMS.txt). La [fiche de version](https://github.com/Deyron023/DEYOffice/releases/tag/v1.5.0) détaille les changements. Depuis la version 1.5.0, le lanceur vérifie la signature du catalogue, puis la taille et l’empreinte du paquet avant de proposer son installation.
 
 DEYOffice est un projet indépendant. LibreOffice est édité par The Document Foundation. Ce dépôt diffuse les programmes et leur documentation. Le code source de DEYOffice n’est pas publié.

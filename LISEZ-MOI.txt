@@ -1,5 +1,37 @@
-DEYOffice 1.3 pour Windows
+DEYOffice 1.5.0 pour Windows
 Édition gratuite • Interface DeyCrypto
+
+Vous utilisez déjà une ancienne version ?
+La première mise à jour vers DEYOffice 1.5.0 se fait à la main.
+Enregistrez vos documents et fermez les applications DEYOffice.
+Téléchargez la version Windows sur la page du projet.
+https://deyron023.github.io/DEYOffice/?os=windows
+
+• Applications installées — lancez DEYOffice-Setup.exe et sélectionnez
+  les applications à mettre à jour. Pour accéder aux paramètres de la
+  suite, ajoutez « Accueil complet » si vous ne l’avez pas encore.
+• Version portable — remplacez votre ancien DEYOffice.exe par la nouvelle
+  version au même emplacement pour conserver vos raccourcis.
+
+Mises à jour suivantes
+Dans l’accueil, ouvrez Paramètres → Mises à jour et cliquez sur
+« Rechercher une mise à jour ». La vérification contacte GitHub à votre
+demande. Si une version plus récente est proposée, enregistrez vos
+documents, fermez les éditeurs puis choisissez « Télécharger et installer ».
+
+Si vous avez installé une application seule, ouvrez son raccourci de
+réglages dans le menu Démarrer, par exemple « Paramètres DEYOffice Writer ».
+Vous y trouverez « Rechercher une mise à jour » et « Ajouter les thèmes ».
+Le raccourci habituel de l’application ouvre directement l’éditeur.
+
+Avec la version installée, l’accueil se ferme et l’installateur prend le
+relais. Choisissez les applications à mettre à jour. En version portable,
+l’ancien exécutable est sauvegardé puis remplacé. Relancez DEYOffice.exe.
+
+DEYOffice vérifie la signature du catalogue des mises à jour puis la taille
+et l’empreinte SHA-256 du téléchargement. Les exécutables Windows ne sont
+pas signés individuellement. Pour les téléchargements manuels, vous pouvez
+consulter les empreintes dans SHA256SUMS.txt.
 
 La fenêtre « Un geste solidaire »
 Au démarrage, vous pouvez soutenir Enfants du Désert, la SPA ou la
@@ -12,37 +44,17 @@ la suite sur votre compte Windows. Pour la retrouver, maintenez Maj pendant
 le lancement ou ouvrez Paramètres, Solidarité, puis Voir les organismes
 depuis l’accueil. Décochez la case pour rétablir l’affichage au démarrage.
 
-LibreOffice requis • Installateurs DEYOffice 1.3.1
-Ouvrez DEYOffice-Setup.exe ou un installateur individuel. Si vous avez
-téléchargé l’archive ZIP, décompressez-la d’abord. Les huit installateurs
-vérifient la présence de LibreOffice. Si le logiciel est détecté, le choix
-des applications est disponible sans autre téléchargement.
-
-Si LibreOffice manque sur votre PC Windows x64 ou ARM64
-1. Cliquez sur « Télécharger LibreOffice ». DEYOffice télécharge le fichier
-   MSI officiel adapté à votre PC et vérifie son empreinte SHA-256.
-2. Cliquez sur « Installer LibreOffice » et suivez l’assistant Windows.
-   Windows peut demander l’autorisation d’un administrateur.
-3. Une fois LibreOffice détecté, poursuivez l’installation de DEYOffice.
-
-Si le téléchargement échoue, cliquez sur « Site officiel » ou rendez-vous
-sur https://fr.libreoffice.org/download/ pour installer LibreOffice.
-Revenez ensuite dans DEYOffice et cliquez sur « Vérifier à nouveau ».
-Si LibreOffice est installé ailleurs, cliquez sur « Localiser » et
-sélectionnez le fichier soffice.exe dans le dossier program de LibreOffice.
-
 Installation au choix
-Dans l’installateur général, cochez les applications à installer. Pour une
-première installation, Writer, Calc et Impress sont présélectionnés.
-Si des applications 1.2 sont détectées, seules celles à mettre à jour
-sont présélectionnées.
+Décompressez l’archive et lancez DEYOffice-Setup.exe. Cochez uniquement
+les applications à installer. Pour une première installation, Writer, Calc
+et Impress sont présélectionnés.
 Ajoutez si besoin Draw, Base, Math ou le convertisseur. L’option Accueil
 complet installe le lanceur commun, qui donne accès à tous les outils.
 Cochez l’option Bureau si vous souhaitez des raccourcis supplémentaires.
 Cliquez sur Installer. L’installation concerne votre compte Windows.
 
-Pour installer une seule application, vous pouvez télécharger son propre
-installateur dans la rubrique « Les applications » du site DEYOffice.
+Vous pouvez également choisir un seul installateur dans la rubrique
+« Les applications Windows » du site. Il contient le paquet sélectionné.
 Lancez les applications depuis le dossier DEYOffice du menu Démarrer.
 Pour en retirer une seule, ouvrez Paramètres Windows, Applications,
 Applications installées, puis recherchez DEYOffice et le nom du module.
@@ -53,10 +65,13 @@ Chaque application utilise un dossier de réglages distinct dans
 %LOCALAPPDATA%\DEYOffice\Applications. L’installation ne change pas
 les applications par défaut de Windows.
 
-La version portable DEYOffice.exe nécessite aussi LibreOffice pour Windows.
-Installez d’abord LibreOffice si nécessaire. Pour indiquer son emplacement,
-choisissez le fichier LibreOffice\program\soffice.exe dans la boîte de
-dialogue du module ou via Paramètres puis Localiser dans l’accueil.
+Pour utiliser la suite sans l’installer, ouvrez simplement DEYOffice.exe.
+LibreOffice pour Windows est nécessaire dans les deux cas. S’il manque
+sur un PC x64 ou ARM64, utilisez « Télécharger LibreOffice » dans
+l’installateur. Après vérification du fichier, choisissez « Installer
+LibreOffice » et suivez les étapes proposées par Windows. En cas d’échec
+de la détection, indiquez le fichier LibreOffice\program\soffice.exe dans
+la boîte de dialogue du module ou via Paramètres puis Localiser dans l’accueil.
 
 L’accueil et les éditeurs
 Créez un document vierge ou choisissez un modèle. Chaque modèle s’ouvre
@@ -94,6 +109,28 @@ Les fichiers TXT et CSV doivent être en UTF-8. Le texte brut perd la mise
 en page. Vérifiez le résultat des conversions de documents complexes,
 notamment les polices, graphiques et formules. Les macros sont désactivées
 pendant la conversion. Ce traitement utilise le logiciel local LibreOffice.
+
+Installer Menthe et Lilas dans votre LibreOffice habituel
+Dans l’accueil, ouvrez Paramètres → Environnement → Ajouter les thèmes.
+Vous pouvez aussi choisir « Ajouter les thèmes » depuis le raccourci de
+réglages d’une application dans le menu Démarrer.
+DEYOffice choisit l’extension adaptée à votre version de LibreOffice
+à partir de la version 25.2. Confirmez l’installation dans LibreOffice.
+Ouvrez Outils → Options → LibreOffice → Apparence. Activez les thèmes
+d’application si l’option existe et sélectionnez DEYOffice Menthe
+ou DEYOffice Lilas. Redémarrez LibreOffice si nécessaire.
+
+Vous pouvez aussi installer directement un seul fichier OXT depuis
+le gestionnaire d’extensions de LibreOffice (Ctrl + Alt + E → Ajouter).
+Vérifiez votre version dans Aide → À propos de LibreOffice.
+
+• LibreOffice 25.2.x — DEYOffice-Themes-25.2.oxt
+• LibreOffice 25.8 et versions suivantes — DEYOffice-Themes-25.8.oxt
+
+Les deux thèmes sont inclus dans chaque fichier. L’extension applique
+les couleurs dans votre profil habituel. Les rubans personnalisés sont
+liés au profil DEYOffice. Pour retirer les couleurs, revenez à votre ancien
+thème dans Apparence, puis retirez l’extension dans le gestionnaire.
 
 Personnalisation et retour aux réglages d’origine
 Les réglages, les ressources et l’historique de l’accueil sont conservés dans
