@@ -1,10 +1,17 @@
-DEYOffice 1.5.0 pour Windows
+DEYOffice 1.5.1 pour Windows
 Édition gratuite • Interface DeyCrypto
 
-Vous utilisez déjà une ancienne version ?
-La première mise à jour vers DEYOffice 1.5.0 se fait à la main.
-Enregistrez vos documents et fermez les applications DEYOffice.
-Téléchargez la version Windows sur la page du projet.
+Passer à la version 1.5.1
+Enregistrez vos documents avant de lancer une mise à jour.
+
+Depuis la version 1.5.0, ouvrez Paramètres → Mises à jour dans l’accueil,
+puis cliquez sur « Rechercher une mise à jour ». Choisissez « Télécharger
+et installer » et suivez les indications. Si vous avez installé une seule
+application, ouvrez son raccourci de réglages dans le menu Démarrer,
+par exemple « Paramètres DEYOffice Writer ».
+
+Avec une version antérieure à la 1.5.0, fermez les applications DEYOffice
+et téléchargez la version Windows sur la page du projet.
 https://deyron023.github.io/DEYOffice/?os=windows
 
 • Applications installées — lancez DEYOffice-Setup.exe et sélectionnez
@@ -13,20 +20,25 @@ https://deyron023.github.io/DEYOffice/?os=windows
 • Version portable — remplacez votre ancien DEYOffice.exe par la nouvelle
   version au même emplacement pour conserver vos raccourcis.
 
-Mises à jour suivantes
-Dans l’accueil, ouvrez Paramètres → Mises à jour et cliquez sur
-« Rechercher une mise à jour ». La vérification contacte GitHub à votre
-demande. Si une version plus récente est proposée, enregistrez vos
-documents, fermez les éditeurs puis choisissez « Télécharger et installer ».
+Mises à jour à partir de la version 1.5.1
+Au lancement, après l’éventuelle fenêtre de dons, DEYOffice consulte en
+arrière-plan le catalogue hébergé sur GitHub. Si vous êtes hors ligne ou
+déjà à jour, aucune alerte ne s’affiche. Le téléchargement du programme
+commence uniquement quand vous cliquez sur « Installer ».
 
-Si vous avez installé une application seule, ouvrez son raccourci de
-réglages dans le menu Démarrer, par exemple « Paramètres DEYOffice Writer ».
-Vous y trouverez « Rechercher une mise à jour » et « Ajouter les thèmes ».
-Le raccourci habituel de l’application ouvre directement l’éditeur.
+• Depuis l’accueil installé, l’installateur met à jour les applications
+  DEYOffice déjà installées et conserve leurs raccourcis. Depuis un module
+  dédié, il met à jour ce module seul. Confirmez si Windows le demande.
+• En version portable, DEYOffice sauvegarde l’ancien exécutable puis le
+  remplace au même emplacement. Fermez et relancez DEYOffice.exe.
+• « Plus tard » reporte l’annonce de cette version pendant 24 heures
+  pour toutes les applications DEYOffice de votre compte Windows.
 
-Avec la version installée, l’accueil se ferme et l’installateur prend le
-relais. Choisissez les applications à mettre à jour. En version portable,
-l’ancien exécutable est sauvegardé puis remplacé. Relancez DEYOffice.exe.
+Pour désactiver la recherche automatique, ouvrez Paramètres → Mises à jour
+et désactivez « Vérification au démarrage ». Ce choix est partagé par vos
+applications. « Rechercher une mise à jour » reste disponible à tout
+moment, même après un report. Les deux commandes sont aussi accessibles
+depuis le raccourci de réglages d’une application dans le menu Démarrer.
 
 DEYOffice vérifie la signature du catalogue des mises à jour puis la taille
 et l’empreinte SHA-256 du téléchargement. Les exécutables Windows ne sont
