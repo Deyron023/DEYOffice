@@ -1,13 +1,19 @@
-DEYOffice 1.5.0 pour Linux
+DEYOffice 1.5.1 pour Linux
 
 DEYOffice réutilise le LibreOffice installé sur votre ordinateur.
 Les fichiers .exe sont réservés à Windows. Sous Linux, choisissez une
 des trois méthodes ci-dessous. Aucun compte, abonnement ou don n’est requis.
 
-Vous utilisez déjà DEYOffice 1.4.0 ?
+Passer à la version 1.5.1
 
-La première mise à jour se fait à la main. Enregistrez vos documents,
-fermez DEYOffice et téléchargez la version 1.5.0 sur la page Linux.
+Depuis la version 1.5.0, ouvrez Réglages → Mises à jour de DEYOffice dans
+l’accueil et cliquez sur « Rechercher une mise à jour ». Pour les raccourcis
+personnels, choisissez « Mettre à jour ». Pour un JAR portable ou un paquet
+Debian, cliquez sur « Choisir un dossier… », puis lancez le JAR téléchargé
+ou ouvrez le DEB dans la logithèque.
+
+Avec une version antérieure à la 1.5.0, enregistrez vos documents,
+fermez DEYOffice et téléchargez la version 1.5.1 sur la page Linux.
 https://deyron023.github.io/DEYOffice/?os=linux#linux
 
 • Avec le ZIP ou le JAR, ouvrez le nouveau DEYOffice.jar comme indiqué
@@ -18,20 +24,27 @@ https://deyron023.github.io/DEYOffice/?os=linux#linux
 • Si vous utilisez uniquement les couleurs dans LibreOffice, suivez la
   méthode 1. La version de LibreOffice détermine le fichier OXT à choisir.
 
-Mises à jour suivantes
+Mises à jour à partir de la version 1.5.1
 
-Depuis l’accueil, ouvrez Réglages → Mises à jour de DEYOffice et cliquez
-sur « Rechercher une mise à jour ». Cette vérification contacte GitHub à
-votre demande. Si une nouvelle version est disponible, enregistrez vos
-documents et suivez les indications qui correspondent à votre installation.
+À chaque ouverture graphique, après l’éventuelle fenêtre de dons, DEYOffice
+consulte en arrière-plan le catalogue hébergé sur GitHub. Si vous êtes hors
+ligne ou déjà à jour, aucune alerte ne s’affiche. Enregistrez vos documents
+puis cliquez sur « Installer la mise à jour » pour lancer le téléchargement.
+« Plus tard » reporte l’annonce de cette version pendant 24 heures.
 
-• Raccourcis personnels — ouvrez l’accueil depuis le menu des applications
-  et choisissez « Mettre à jour ». Relancez ensuite DEYOffice depuis le menu.
-• JAR portable — cliquez sur « Choisir un dossier… », puis lancez le fichier
-  téléchargé depuis ce dossier. Si vous avez créé vos propres raccourcis,
-  vérifiez qu’ils pointent vers le nouveau JAR.
-• Paquet Debian — cliquez sur « Choisir un dossier… » et ouvrez le DEB
-  téléchargé dans la logithèque. Confirmez l’installation du paquet.
+• Raccourcis personnels — la copie du lanceur utilisée par vos raccourcis
+  est mise à jour sur place. Fermez puis rouvrez DEYOffice depuis le menu.
+• JAR portable — DEYOffice sauvegarde l’ancien JAR puis le remplace sur
+  place si possible. Sinon, il dépose une nouvelle copie dans un sous-dossier
+  de votre dossier personnel. Relancez le JAR à l’emplacement indiqué.
+• Paquet Debian — le DEB téléchargé s’ouvre dans la logithèque. Confirmez
+  l’installation si le système le demande, puis relancez DEYOffice.
+
+Dans Réglages → Mises à jour de DEYOffice, décochez « Rechercher
+automatiquement au démarrage » pour désactiver ces vérifications.
+« Rechercher une mise à jour » reste disponible, même après un report.
+Si votre bureau le permet, un clic droit sur un raccourci personnel propose
+aussi « Réglages et mises à jour ».
 
 DEYOffice vérifie la signature du catalogue des mises à jour puis la taille
 et l’empreinte SHA-256 du téléchargement. Les mises à jour de LibreOffice
@@ -70,7 +83,7 @@ gestionnaire d’extensions.
 
 Le lanceur nécessite un bureau graphique, Java 11 ou plus récent avec prise
 en charge graphique et LibreOffice 7 ou ultérieur avec les modules souhaités.
-Extrayez DEYOffice-1.5.0-Linux.zip. Ouvrez un terminal dans le dossier où se
+Extrayez DEYOffice-1.5.1-Linux.zip. Ouvrez un terminal dans le dossier où se
 trouve DEYOffice.jar. Lancez ces commandes avec votre compte habituel.
 
   java -version
@@ -87,11 +100,11 @@ Vous pouvez aussi continuer à lancer le JAR sans créer de raccourcis.
 
 3. Installer le paquet système sur Debian, Ubuntu ou Linux Mint
 
-Si votre système accepte les paquets .deb, ouvrez DEYOffice-1.5.0-Linux.deb
+Si votre système accepte les paquets .deb, ouvrez DEYOffice-1.5.1-Linux.deb
 dans la logithèque. Vous pouvez aussi utiliser cette commande depuis le
 dossier du téléchargement lorsque votre système dispose d’APT.
 
-  sudo apt install ./DEYOffice-1.5.0-Linux.deb
+  sudo apt install ./DEYOffice-1.5.1-Linux.deb
 
 Le paquet fournit l’accueil DEYOffice et sept outils au menu des applications.
 LibreOffice reste nécessaire. Si vous avez déjà créé des raccourcis personnels
@@ -143,6 +156,7 @@ Une annulation conserve les copies déjà terminées.
 
 Commandes de la version portable, depuis le dossier contenant le JAR
 
+java -jar DEYOffice.jar --settings
 java -jar DEYOffice.jar --themes
 java -jar DEYOffice.jar --writer
 java -jar DEYOffice.jar --convert
