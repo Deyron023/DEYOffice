@@ -1,0 +1,142 @@
+DEYOffice 1.4.0 pour Linux
+
+DEYOffice réutilise le LibreOffice installé sur votre ordinateur.
+Les fichiers .exe sont réservés à Windows. Sous Linux, choisissez une
+des trois méthodes ci-dessous. Aucun compte, abonnement ou don n’est requis.
+
+1. Utiliser uniquement les couleurs dans LibreOffice
+
+Vous pouvez installer les deux thèmes Menthe et Lilas sans lancer DEYOffice
+ni installer Java pour le lanceur. Vérifiez la version de LibreOffice dans
+Aide → À propos de LibreOffice. Choisissez un seul fichier dans le ZIP.
+
+• LibreOffice 25.2.x — DEYOffice-Themes-25.2.oxt
+• LibreOffice 25.8 et versions suivantes — DEYOffice-Themes-25.8.oxt
+• LibreOffice 7.x et 24.x — aucune de ces extensions ne convient.
+  Le lanceur de la méthode 2 ou 3 propose une palette et les onglets
+  disponibles. Le thème complet nécessite LibreOffice 25.2 ou ultérieur.
+
+Dans LibreOffice, ouvrez le gestionnaire d’extensions (Ctrl + Alt + E).
+Cliquez sur Ajouter, sélectionnez le fichier .oxt extrait et confirmez
+l’installation pour votre compte. Si vous utilisez déjà le lanceur, ouvrez
+plutôt Réglages → Ajouter les deux thèmes à mon LibreOffice habituel…
+Le lanceur choisit le fichier adapté. Confirmez dans LibreOffice.
+
+Dans Outils → Options → LibreOffice → Apparence, sélectionnez DEYOffice
+Menthe ou DEYOffice Lilas. Activez les thèmes d’application si l’option
+est disponible. Relancez LibreOffice si nécessaire. Certains éléments
+restent sous le contrôle du bureau Linux. Le fichier OXT contient uniquement
+les couleurs. Pour les rubans et raccourcis, utilisez le lanceur.
+
+Après une mise à niveau de 25.2 vers 25.8 ou plus récent, remplacez
+l’ancienne extension par la nouvelle. Pour retirer les couleurs, revenez
+au thème précédent dans Apparence, puis supprimez l’extension dans le
+gestionnaire d’extensions.
+
+2. Ouvrir DEYOffice sans connaître sa distribution Linux
+
+Le lanceur nécessite un bureau graphique, Java 11 ou plus récent avec prise
+en charge graphique et LibreOffice 7 ou ultérieur avec les modules souhaités.
+Extrayez DEYOffice-1.4.0-Linux.zip. Ouvrez un terminal dans le dossier où se
+trouve DEYOffice.jar. Lancez ces commandes avec votre compte habituel.
+
+  java -version
+  java -jar DEYOffice.jar
+
+Si la commande java est introuvable, la version est trop ancienne ou Java
+est limité aux serveurs (« headless »), installez un environnement Java
+graphique (JRE complet) depuis la logithèque de votre distribution.
+
+Pour retrouver vos outils dans le menu des applications, ouvrez Réglages
+→ Installer des raccourcis… et cochez, par exemple, Writer et Calc.
+Le lanceur copie le JAR et les icônes dans votre dossier personnel.
+Vous pouvez aussi continuer à lancer le JAR sans créer de raccourcis.
+
+3. Installer le paquet système sur Debian, Ubuntu ou Linux Mint
+
+Si votre système accepte les paquets .deb, ouvrez DEYOffice-1.4.0-Linux.deb
+dans la logithèque. Vous pouvez aussi utiliser cette commande depuis le
+dossier du téléchargement lorsque votre système dispose d’APT.
+
+  sudo apt install ./DEYOffice-1.4.0-Linux.deb
+
+Le paquet fournit l’accueil DEYOffice et sept outils au menu des applications.
+LibreOffice reste nécessaire. Si vous avez déjà créé des raccourcis personnels
+avec la méthode 2, retirez-les depuis le lanceur portable avant de passer au
+paquet système pour éviter de conserver deux versions.
+
+Première ouverture
+
+1. Ouvrez le JAR ou lancez DEYOffice depuis le menu des applications.
+   « Un geste solidaire » propose les sites d’Enfants du Désert, de la SPA
+   et de la Fondation 30 Millions d’Amis. Échap ou « Continuer sans donner » ouvre
+   le logiciel. L’option « Ne plus afficher au démarrage » est partagée
+   par les modules. Réglages → Solidarité permet de la modifier.
+2. Choisissez Writer, Calc, Impress, Draw, Base ou Math. Utilisez aussi les
+   trois modèles inclus. Un modèle s’ouvre en copie. Les fichiers ouverts
+   depuis l’accueil peuvent être épinglés. Retirer un fichier de la liste
+   laisse le document sur le disque.
+3. Dans Réglages, choisissez Menthe, Lilas ou LibreOffice. Menthe et Lilas
+   utilisent chacun un profil neuf dédié à la version du moteur. Lors du
+   premier démarrage, la préparation des rubans et icônes peut prendre
+   quelques secondes. Vos réglages et extensions ne sont pas copiés dans
+   ces profils. L’option LibreOffice utilise votre profil habituel, avec
+   les couleurs de la méthode 1 si vous les avez activées.
+
+Compatibilité et dépannage
+
+Pour identifier la version et l’installation de LibreOffice détectées,
+utilisez la commande correspondant à votre édition.
+
+  Version portable, dans le dossier extrait
+  java -jar DEYOffice.jar --diagnostic
+
+  Paquet système
+  java -jar /usr/share/deyoffice/DEYOffice.jar --diagnostic
+
+Si LibreOffice n’est pas détecté, sélectionnez son exécutable libreoffice
+ou soffice depuis Réglages → Localiser. Réglages propose aussi Flatpak ou
+Snap selon votre installation. Choisissez un dossier auquel votre paquet
+a accès. Les autorisations de fichiers de ces formats peuvent limiter
+l’ouverture et l’export. La disponibilité des icônes et rubans dépend des
+ressources installées avec LibreOffice. Le paquet Colibre sombre SVG est
+facultatif. Si le module Base le demande, installez aussi la prise en charge
+Java de LibreOffice auprès de votre distribution.
+
+Le convertisseur prépare une copie de travail par document et n’écrase
+jamais un fichier existant. Les textes TXT et CSV doivent être en UTF-8.
+Le PDF est disponible en sortie. Vérifiez la mise en page des conversions.
+Une annulation conserve les copies déjà terminées.
+
+Commandes de la version portable, depuis le dossier contenant le JAR
+
+java -jar DEYOffice.jar --themes
+java -jar DEYOffice.jar --writer
+java -jar DEYOffice.jar --convert
+java -jar DEYOffice.jar --install home writer calc
+java -jar DEYOffice.jar --uninstall
+
+L’option --themes propose l’extension adaptée à LibreOffice.
+L’option --install sans nom installe tous les raccourcis personnels.
+Avec des noms, elle ajoute les raccourcis choisis et garde les autres.
+Les noms acceptés sont home, writer, calc, impress, draw, base, math et
+convert. Les mêmes noms précédés de -- démarrent les outils séparément.
+
+Désinstallation
+
+Dans la version portable, choisissez Réglages → Retirer les raccourcis…
+ou utilisez la commande --uninstall. Cette opération retire les raccourcis
+personnels et la copie installée du lanceur. Vous pouvez ensuite supprimer
+le dossier extrait.
+Pour le paquet .deb, utilisez la logithèque ou sudo apt remove deyoffice.
+Si vous avez ajouté l’extension OXT, retirez-la séparément selon la méthode 1.
+Les préférences et profils personnels restent après désinstallation.
+Par défaut ils se trouvent dans ~/.config/deyoffice, les lanceurs personnels
+dans ~/.local/share/applications et le JAR dans ~/.local/share/deyoffice.
+Les dossiers XDG_CONFIG_HOME et XDG_DATA_HOME sont respectés. Pour Flatpak
+et Snap, les profils dédiés sont dans le dossier utilisateur du paquet.
+
+Distribution indépendante de The Document Foundation. Les polices Jersey 10
+et Nunito Sans sont accompagnées de leurs licences OFL dans le JAR.
+Les paquets DEYOffice ne sont pas signés. Les empreintes SHA-256 sont
+fournies dans SHA256SUMS-Linux.txt.

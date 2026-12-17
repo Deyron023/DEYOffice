@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0c0e1c">
   <meta name="referrer" content="no-referrer">
-  <title>DEYOffice — Votre suite bureautique à la carte pour Windows</title>
-  <meta name="description" content="Retrouvez les six éditeurs de LibreOffice et un convertisseur de fichiers dans DEYOffice. Téléchargez gratuitement la suite ou chaque application pour Windows.">
+  <title>DEYOffice — Votre suite bureautique pour Windows et Linux</title>
+  <meta name="description" content="Téléchargez DEYOffice gratuitement pour Windows et Linux. Retrouvez vos six éditeurs, convertissez vos documents et personnalisez LibreOffice avec les thèmes Menthe et Lilas.">
   <link rel="canonical" href="https://deyron023.github.io/DEYOffice/">
   <meta property="og:url" content="https://deyron023.github.io/DEYOffice/">
   <meta property="og:title" content="DEYOffice — Votre suite bureautique à la carte">
-  <meta property="og:description" content="Un accueil en français pour LibreOffice, six éditeurs et un convertisseur par lots. Gratuit pour Windows.">
+  <meta property="og:description" content="Un accueil en français pour LibreOffice, six éditeurs et un convertisseur par lots. Gratuit pour Windows et Linux.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:image" content="https://deyron023.github.io/DEYOffice/Apercu.png">
@@ -20,8 +20,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="DEYOffice.ico">
   <link rel="preload" href="nunito.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="site.js?v=1.3.1"></script>
+  <link rel="stylesheet" href="style.css?v=1.4.0">
+  <script defer src="site.js?v=1.4.0"></script>
 </head>
 <body id="haut">
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -46,8 +46,10 @@
     <div class="wrap bar">
       <a class="brand" href="#haut" aria-label="DEYOffice, accueil"><img width="40" height="40" src="DEYOffice.ico" alt=""><span>DEY<b>Office</b></span></a>
       <nav id="nav" aria-label="Navigation principale">
-        <a href="#applications">Applications</a>
-        <a href="#installation">Installation</a>
+        <a class="win-only" href="#applications">Applications</a>
+        <a class="win-only" href="#installation">Installation</a>
+        <a href="?os=linux#linux">Linux</a>
+        <a class="linux-only" href="#themes">Thèmes</a>
         <a href="#faq">FAQ</a>
       </nav>
       <a class="github" href="https://github.com/Deyron023/DEYOffice" aria-label="DEYOffice sur GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub<svg aria-hidden="true"><use href="#i-external"/></svg></a>
@@ -58,14 +60,24 @@
     <section class="hero" aria-labelledby="titre">
       <div class="wrap hero-in">
         <div class="intro">
-          <div class="platform"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows<span></span>Applications 1.3</div>
+          <div class="systems" role="group" aria-label="Choisir le système">
+            <a data-os="windows" href="?os=windows#haut"><svg aria-hidden="true"><use href="#i-windows"/></svg>Windows</a>
+            <a data-os="linux" href="?os=linux#linux"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m6 9 3 3-3 3m6 0h5"/></svg>Linux</a>
+          </div>
           <h1 id="titre">Votre suite<br>bureautique<br><em>à la carte.</em></h1>
           <p>Les six éditeurs de LibreOffice et un convertisseur de fichiers, réunis dans un espace en français. Gratuit et sans inscription.</p>
-          <div class="actions">
-            <a class="btn primary" href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe" aria-describedby="requis"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger DEYOffice</a>
+          <div class="actions win-only">
+            <a class="btn primary" href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe" aria-describedby="requis"><svg aria-hidden="true"><use href="#i-download"/></svg>Installer sur Windows</a>
             <a class="btn secondary" href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe" aria-describedby="requis">Version portable</a>
           </div>
-          <div class="fine" id="requis">Si LibreOffice manque, utilisez l’installateur 1.3.1. S’il est déjà installé, la version portable suffit. <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt">EXE non signés · Vérifier les empreintes SHA-256<svg aria-hidden="true"><use href="#i-download"/></svg></a></div>
+          <div class="fine win-only" id="requis">Si LibreOffice manque, utilisez l’installateur 1.3.1. S’il est déjà installé, la version portable suffit. <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/SHA256SUMS.txt">EXE non signés · Vérifier les empreintes SHA-256<svg aria-hidden="true"><use href="#i-download"/></svg></a></div>
+          <div class="actions linux-only">
+            <a class="btn primary" download href="DEYOffice-1.4.0-Linux.zip" aria-describedby="prerequis-linux"><svg aria-hidden="true"><use href="#i-download"/></svg>Linux portable · ZIP</a>
+            <a class="btn secondary" href="#themes">Thèmes seuls</a>
+          </div>
+          <div class="fine linux-only" id="prerequis-linux">Version 1.4.0 · LibreOffice 7+ et Java graphique 11+
+            <a href="#linux">Guide de démarrage et paquet Debian (.deb) ↓</a>
+          </div>
         </div>
         <figure id="apercu" aria-label="Captures de DEYOffice">
           <div class="aurora" aria-hidden="true">
@@ -84,10 +96,13 @@
               <g color="#8ffbea"><use href="#glint" transform="translate(976 531) scale(1.05)"/><use href="#glint" transform="translate(996 561) scale(.46)"/><use href="#glint" transform="translate(160 568) scale(.54)"/></g>
             </svg>
           </div>
-          <a id="zoom" class="screen" href="Accueil.png" aria-label="Agrandir la capture de l’accueil">
+          <a class="screen linux-only" id="linux-shot" href="Linux.png" aria-label="Agrandir la capture de DEYOffice sous Linux">
+            <img src="Linux.png" width="1150" height="785" alt="Accueil Linux de DEYOffice avec les six éditeurs, trois modèles et le convertisseur.">
+          </a>
+          <a id="zoom" class="screen win-only" href="Accueil.png" aria-label="Agrandir la capture de l’accueil">
             <img id="shot" src="Accueil.png" width="2380" height="1580" fetchpriority="high" alt="Accueil avec les six éditeurs, les modèles et les documents récents.">
           </a>
-          <figcaption>
+          <figcaption class="win-only">
             <div class="views" aria-label="Choisir la capture">
                 <a href="Accueil.png" data-view data-alt="Accueil avec les six éditeurs, les modèles et les documents récents." aria-current="true"><svg aria-hidden="true"><use href="#i-home"/></svg>Accueil</a>
                 <a href="Modeles.png" data-view data-alt="Modèles de compte rendu, de budget et de présentation."><svg aria-hidden="true"><use href="#i-tiles"/></svg>Modèles</a>
@@ -98,8 +113,49 @@
         </figure>
       </div>
     </section>
-    <section class="wrap catalog" id="applications" aria-labelledby="tit-apps">
-      <h2 id="tit-apps">Les applications</h2>
+    <section class="wrap linux-only catalog" id="linux" aria-labelledby="linux-title">
+      <h2 id="linux-title">Démarrer sur Linux</h2>
+      <p class="lead">DEYOffice utilise le LibreOffice déjà installé sur votre ordinateur. Les fichiers .exe sont réservés à Windows.</p>
+      <div class="linux-options">
+        <article>
+          <span class="platform">Sans installation</span>
+          <h3>Version portable</h3>
+          <p>En cas de doute, choisissez le ZIP. Ouvrez un terminal dans le dossier extrait et exécutez cette commande avec Java graphique 11 ou plus récent.</p>
+          <code>java -jar DEYOffice.jar</code>
+          <p>Dans Réglages, choisissez « Installer des raccourcis… » pour ajouter vos applications préférées au menu.</p>
+          <a class="btn primary" download href="DEYOffice-1.4.0-Linux.zip"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger le ZIP</a>
+        </article>
+        <article>
+          <span class="platform">Debian · Ubuntu · Mint</span>
+          <h3>Installation système</h3>
+          <p>Ouvrez le paquet DEB dans la logithèque. Vous trouverez l’accueil, les six éditeurs et le convertisseur dans le menu des applications.</p>
+          <p>Installez les modules LibreOffice dont vous avez besoin. Retirez les raccourcis de la version portable si vous passez au paquet DEB.</p>
+          <a class="btn secondary" download href="DEYOffice-1.4.0-Linux.deb"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger le DEB</a>
+        </article>
+      </div>
+      <article id="themes">
+        <div>
+          <span class="platform">LibreOffice 25.2 et plus</span>
+          <h3>Menthe et Lilas dans votre LibreOffice</h3>
+          <p>Gardez votre profil et vos extensions. Vérifiez la version dans <strong>Aide → À propos de LibreOffice</strong> puis téléchargez le fichier OXT correspondant. Les deux couleurs sont incluses.</p>
+          <p>Avec <strong>Ctrl + Alt + E</strong>, ouvrez le gestionnaire d’extensions et cliquez sur <strong>Ajouter</strong>. Choisissez ensuite le thème dans <strong>Outils → Options → LibreOffice → Apparence</strong>. Activez les thèmes d’application si l’option est disponible.</p>
+          <p>Les couleurs seules fonctionnent sans le lanceur. Pour profiter aussi des rubans et des modèles, ouvrez DEYOffice.</p>
+        </div>
+        <div class="theme-links">
+          <div class="swatches" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="btn secondary" download href="DEYOffice-Themes-25.2.oxt"><svg aria-hidden="true"><use href="#i-download"/></svg>LibreOffice 25.2.x · OXT</a>
+          <a class="btn secondary" download href="DEYOffice-Themes-25.8.oxt"><svg aria-hidden="true"><use href="#i-download"/></svg>LibreOffice 25.8+ · OXT</a>
+        </div>
+      </article>
+      <div class="resources">
+        <a href="Guide-Linux.txt"><svg aria-hidden="true"><use href="#i-book"/></svg>Guide Linux</a>
+        <a href="DEYOffice.jar" download>Lanceur JAR seul</a>
+        <a href="SHA256SUMS-Linux.txt">Empreintes SHA-256</a>
+      </div>
+      <p class="tested">Paquets non signés. Essais sous Debian 13 avec LibreOffice 25.2 et Java 21. Les rubans et icônes dépendent des composants installés. Flatpak et Snap restent à vérifier.</p>
+    </section>
+    <section class="wrap catalog win-only" id="applications" aria-labelledby="tit-apps">
+      <h2 id="tit-apps">Les applications Windows</h2>
       <p class="lead">Installez chaque application séparément avec son propre raccourci Windows.</p>
       <ul class="apps" role="list">
         <li style="--rgb:85, 144, 255">
@@ -167,7 +223,7 @@
         <a class="btn secondary" href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice-Setup.exe"><svg aria-hidden="true"><use href="#i-download"/></svg>Télécharger la suite</a>
       </div>
     </section>
-    <section id="installation" aria-labelledby="tit-install">
+    <section class="win-only" id="installation" aria-labelledby="tit-install">
       <div class="wrap steps">
         <div class="setup">
           <a href="Installation.png?v=1.3.1" id="setup" aria-label="Agrandir la capture de l’installateur">
@@ -207,11 +263,15 @@
           <summary>Quelle est la différence avec LibreOffice&nbsp;?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
           <p>DEYOffice ajoute un accueil pour retrouver vos fichiers, épingler vos documents et partir d’un modèle. Writer, Calc, Impress et Draw proposent un ruban à onglets. Base et Math conservent leurs barres d’outils classiques. LibreOffice reste le logiciel qui édite vos documents.</p>
         </details>
-        <details>
+        <details class="linux-only">
+          <summary>Comment vérifier l’installation sous Linux&nbsp;?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <p>Dans le dossier extrait, lancez <code>java -jar DEYOffice.jar --diagnostic</code>. Si LibreOffice est introuvable, utilisez Réglages → Localiser pour choisir le programme libreoffice ou soffice. Voir le <a href="Guide-Linux.txt">guide Linux</a>.</p>
+        </details>
+        <details class="win-only">
           <summary>LibreOffice n’est pas détecté. Que faire&nbsp;?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
           <p>Si LibreOffice est déjà installé, cliquez sur «&nbsp;Localiser&nbsp;» et sélectionnez <code>soffice.exe</code> dans son dossier <code>program</code>. Si le téléchargement intégré échoue, utilisez «&nbsp;Site officiel&nbsp;», installez LibreOffice puis cliquez sur «&nbsp;Vérifier à nouveau&nbsp;» dans DEYOffice.</p>
         </details>
-        <details>
+        <details class="win-only">
           <summary>Puis-je utiliser DEYOffice sans l’installer&nbsp;?<svg aria-hidden="true"><use href="#i-plus"/></svg></summary>
           <p>Oui. Ouvrez la <a href="https://github.com/Deyron023/DEYOffice/releases/download/v1.3.1/DEYOffice.exe">version portable de DEYOffice</a> sur un PC équipé de LibreOffice. Les réglages de DEYOffice restent sur votre compte Windows.</p>
         </details>
@@ -236,7 +296,8 @@
     <div class="wrap">
       <a class="brand" href="#haut" aria-label="DEYOffice, retour en haut"><img width="40" height="40" src="DEYOffice.ico" alt=""><span>DEY<b>Office</b></span></a>
       <div class="links">
-        <a href="https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1">Installateurs 1.3.1</a>
+        <a class="win-only" href="https://github.com/Deyron023/DEYOffice/releases/tag/v1.3.1">Windows 1.3.1</a>
+        <a class="linux-only" href="#linux">Linux 1.4.0</a>
         <a href="https://github.com/Deyron023/DEYOffice">GitHub<svg aria-hidden="true"><use href="#i-external"/></svg></a>
         <a href="#haut">Haut de page<svg aria-hidden="true"><use href="#i-up"/></svg></a>
       </div>

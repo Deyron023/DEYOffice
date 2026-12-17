@@ -5,6 +5,43 @@
   const $ = id => document.getElementById(id);
   const regular = event => !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey;
 
+  const platforms = [...document.querySelectorAll(".systems a")];
+  const desktopLinux = /Linux/i.test(navigator.userAgentData?.platform || navigator.platform || "") &&
+    !/Android|CrOS/i.test(navigator.userAgent);
+  function choosePlatform() {
+    const preference = new URLSearchParams(location.search).get("os");
+    const hash = location.hash;
+    const os = ["#linux","#themes"].includes(hash) ? "linux" :
+      ["#applications","#installation"].includes(hash) ? "windows" :
+      ["windows","linux"].includes(preference) ? preference :
+      (hash && document.documentElement.dataset.os) || (desktopLinux ? "linux" : "windows");
+    document.documentElement.dataset.os = os;
+    for (const link of platforms) {
+      if (link.dataset.os === os) link.setAttribute("aria-current","true");
+      else link.removeAttribute("aria-current");
+    }
+  }
+  choosePlatform();
+  for (const link of platforms) {
+    link.addEventListener("click", event => {
+      if (!regular(event)) return;
+      event.preventDefault();
+      if (location.protocol === "file:") {
+        location.href = "?os=" + link.dataset.os;
+        return;
+      }
+      history.pushState(null, "", "?os=" + link.dataset.os);
+      choosePlatform();
+    });
+  }
+  window.addEventListener("popstate", choosePlatform);
+  window.addEventListener("hashchange", () => {
+    const before = document.documentElement.dataset.os;
+    choosePlatform();
+    if (before !== document.documentElement.dataset.os && location.hash)
+      $(location.hash.slice(1))?.scrollIntoView();
+  });
+
   const menu = $("menu");
   menu.hidden = false;
   function showNav(open) {
@@ -39,6 +76,7 @@
   const shots = links.map(a => ({ url: a.href, alt: a.dataset.alt, label: a.textContent.trim() }));
   shots.push({url: $("setup").href, alt: $("setup").querySelector("img").alt, label: "Installation"});
   if ($("prerequisite")) shots.push({url: $("prerequisite").href, alt: "Écran de téléchargement de LibreOffice avec les boutons Localiser et Vérifier à nouveau.", label: "LibreOffice"});
+  shots.push({url: $("linux-shot").href, alt: $("linux-shot").querySelector("img").alt, label:"Accueil Linux"});
   const dialog = $("viewer");
   const full = $("full");
   let active = 0;
@@ -86,7 +124,7 @@
     $("caption").textContent = shots[slide].label;
   }
   if (typeof dialog.showModal === "function") {
-    for (const link of [$("zoom"), $("expand"), $("setup"), $("prerequisite")].filter(Boolean)) {
+    for (const link of [$("zoom"), $("expand"), $("setup"), $("prerequisite"), $("linux-shot")].filter(Boolean)) {
       link.addEventListener("click", event => {
         if (!regular(event)) return;
         event.preventDefault();
